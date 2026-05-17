@@ -1,0 +1,430 @@
+Group : rxeng_vip_pkg::apb_coverage_c::apb_cg
+
+===============================================================================
+Group : rxeng_vip_pkg::apb_coverage_c::apb_cg
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/evprj236/projects/UVM/trng4tusr685/ADVHW/HW2/testbench/tb_env/apb_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME                      
+100.00 1      100    1        64           64            uvmtb_apbrx.me.obj.apb_cg 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   rxeng_vip_pkg::apb_coverage_c::apb_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 6        0         6       100.00  
+
+
+Variables for Group  rxeng_vip_pkg::apb_coverage_c::apb_cg
+
+
+VARIABLE  EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+pwrite_cp 2        0         2       100.00  100  1      1        0                    
+prdata_cp 4        0         4       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable pwrite_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for pwrite_cp
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+WRITE 3     1        
+READ  4     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable prdata_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for prdata_cp
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+key_0  1     1        
+key_A5 1     1        
+key_5A 1     1        
+key_en 1     1        
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : uvmtb_apbrx.me.obj.apb_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                                  
+100.00 100.00    1      100    1        1            64           64                    rxeng_vip_pkg::apb_coverage_c::apb_cg 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   uvmtb_apbrx.me.obj.apb_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 6        0         6       100.00  
+
+
+Variables for Group Instance  uvmtb_apbrx.me.obj.apb_cg
+
+
+VARIABLE  EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+pwrite_cp 2        0         2       100.00  100  1      1        0                    
+prdata_cp 4        0         4       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable pwrite_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for pwrite_cp
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+WRITE 3     1        
+READ  4     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable prdata_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for prdata_cp
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+key_0  1     1        
+key_A5 1     1        
+key_5A 1     1        
+key_en 1     1        
+
+
+Group : rxeng_vip_pkg::rx_coverage_c::covgrp
+
+===============================================================================
+Group : rxeng_vip_pkg::rx_coverage_c::covgrp
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/evprj236/projects/UVM/trng4tusr685/ADVHW/HW2/testbench/tb_env/rx_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME                      
+100.00 1      100    1        64           64            uvmtb_apbrx.me.obj.covgrp 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   rxeng_vip_pkg::rx_coverage_c::covgrp
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 12       0         12      100.00  
+Crosses   32       0         32      100.00  
+
+
+Variables for Group  rxeng_vip_pkg::rx_coverage_c::covgrp
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+len_cp   8        0         8       100.00  100  1      1        0                    
+vld_cp   4        0         4       100.00  100  1      1        0                    
+
+
+Crosses for Group  rxeng_vip_pkg::rx_coverage_c::covgrp
+
+
+CROSS   EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+lenXvld 32       0         32      100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable len_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for len_cp
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+len_8 128   1        
+len_7 128   1        
+len_6 128   1        
+len_5 128   1        
+len_4 128   1        
+len_3 128   1        
+len_2 128   1        
+len_1 127   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable vld_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for vld_cp
+
+
+Bins
+
+NAME COUNT AT LEAST 
+p3   6158  1        
+p2   6159  1        
+p1   6159  1        
+full 6159  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross lenXvld
+
+
+Samples crossed: len_cp vld_cp
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 32       0         32      100.00          
+
+
+Automatically Generated Cross Bins for lenXvld
+
+
+Bins
+
+len_cp vld_cp COUNT AT LEAST 
+len_8  p2     32    1        
+len_8  p1     32    1        
+len_8  p3     32    1        
+len_8  full   32    1        
+len_7  p2     32    1        
+len_7  p1     32    1        
+len_7  p3     32    1        
+len_7  full   32    1        
+len_6  p2     32    1        
+len_6  p1     32    1        
+len_6  p3     32    1        
+len_6  full   32    1        
+len_5  p2     32    1        
+len_5  p1     32    1        
+len_5  p3     32    1        
+len_5  full   32    1        
+len_4  p2     32    1        
+len_4  p1     32    1        
+len_4  p3     32    1        
+len_4  full   32    1        
+len_3  p2     32    1        
+len_3  p1     32    1        
+len_3  p3     32    1        
+len_3  full   32    1        
+len_2  p2     32    1        
+len_2  p1     32    1        
+len_2  p3     32    1        
+len_2  full   32    1        
+len_1  p2     32    1        
+len_1  p1     32    1        
+len_1  full   31    1        
+len_1  p3     32    1        
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : uvmtb_apbrx.me.obj.covgrp
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                                 
+100.00 100.00    1      100    1        1            64           64                    rxeng_vip_pkg::rx_coverage_c::covgrp 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   uvmtb_apbrx.me.obj.covgrp
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 12       0         12      100.00  
+Crosses   32       0         32      100.00  
+
+
+Variables for Group Instance  uvmtb_apbrx.me.obj.covgrp
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+len_cp   8        0         8       100.00  100  1      1        0                    
+vld_cp   4        0         4       100.00  100  1      1        0                    
+
+
+Crosses for Group Instance  uvmtb_apbrx.me.obj.covgrp
+
+
+CROSS   EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+lenXvld 32       0         32      100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable len_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for len_cp
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+len_8 128   1        
+len_7 128   1        
+len_6 128   1        
+len_5 128   1        
+len_4 128   1        
+len_3 128   1        
+len_2 128   1        
+len_1 127   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable vld_cp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for vld_cp
+
+
+Bins
+
+NAME COUNT AT LEAST 
+p3   6158  1        
+p2   6159  1        
+p1   6159  1        
+full 6159  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross lenXvld
+
+
+Samples crossed: len_cp vld_cp
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 32       0         32      100.00          
+
+
+Automatically Generated Cross Bins for lenXvld
+
+
+Bins
+
+len_cp vld_cp COUNT AT LEAST 
+len_8  p2     32    1        
+len_8  p1     32    1        
+len_8  p3     32    1        
+len_8  full   32    1        
+len_7  p2     32    1        
+len_7  p1     32    1        
+len_7  p3     32    1        
+len_7  full   32    1        
+len_6  p2     32    1        
+len_6  p1     32    1        
+len_6  p3     32    1        
+len_6  full   32    1        
+len_5  p2     32    1        
+len_5  p1     32    1        
+len_5  p3     32    1        
+len_5  full   32    1        
+len_4  p2     32    1        
+len_4  p1     32    1        
+len_4  p3     32    1        
+len_4  full   32    1        
+len_3  p2     32    1        
+len_3  p1     32    1        
+len_3  p3     32    1        
+len_3  full   32    1        
+len_2  p2     32    1        
+len_2  p1     32    1        
+len_2  p3     32    1        
+len_2  full   32    1        
+len_1  p2     32    1        
+len_1  p1     32    1        
+len_1  full   31    1        
+len_1  p3     32    1
