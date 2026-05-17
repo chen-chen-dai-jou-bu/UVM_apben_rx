@@ -1,48 +1,53 @@
-HW2
-?œâ??€ filelist_apben_rx.f                # Compile order management file
-?œâ??€ Makefile
-?œâ??€ README                             # This file
-?œâ??€ rtl/
-??  ?œâ??€ rx_eng.vp                      # Encrypted RX Engine RTL Code
-??  ?œâ??€ reg_apb.vp                     # Encrypted Register RTL Code
-??  ?”â??€ apben_rx.vp                    # APB enabled RX Engine DUT Top
-?”â??€ testbench/
-    ?œâ??€ agent_apb/
-    ??  ?œâ??€ apb_agent.sv               # apb_agent_c : instantiate APB sequencer, driver and monitor
-    ??  ?œâ??€ apb_driver.sv              # apb_driver_c : drive APB transactions onto APB Bus interface
-    ??  ?œâ??€ apb_monitor.sv             # apb_monitor_c : sample APB bus signals, publish to scoreboard
-    ??  ?œâ??€ sequences/
-    ??  ??  ?”â??€ apb_sequence.sv        # apb_sequence_c : Generate and manage APB Read/Write sequences
-    ??  ?”â??€ transactions/
-    ??      ?”â??€ apb_bus_trans.sv       # apb_bus_trans_c : Transactions used by APB bus
-    ?œâ??€ agent_rx/
-    ??  ?œâ??€ rx_agent.sv                # rx_agent_c : instantiate RX sequencer, driver and in/output monitor
-    ??  ?œâ??€ rx_driver.sv               # rx_driver_c : drive RX transactions onto input interface
-    ??  ?œâ??€ rx_in_monitor.sv           # rx_in_monitor_c : sample RX inputs, publish request to scoreboard
-    ??  ?œâ??€ rx_out_monitor.sv          # rx_out_monitor_c : sample RX outputs, publish response to scoreboard
-    ??  ?œâ??€ sequences/
-    ??  ??  ?œâ??€ rx_no_enable_seq.sv    # rx_no_enable_seq_c : override rx_sequence_c send_enable_cmd() task
-    ??  ??  ?”â??€ rx_sequence.sv         # rx_sequence_c : Generate and manage RX transaction sequences
-    ??  ?”â??€ transactions/
-    ??      ?œâ??€ rx_payload_body.sv     # rx_payload_body_c : RX Data Payload
-    ??      ?œâ??€ rx_req_trans.sv        # rx_req_trans_c : RX request transactions
-    ??      ?”â??€ rx_rsp_trans.sv        # rx_rsp_trans_c : RX response transactions
-    ?œâ??€ interfaces/
-    ??  ?œâ??€ apb_intf.sv                # APB Interface
-    ??  ?”â??€ rx_intf.sv                 # RX Engine Interface
-    ?œâ??€ packages/
-    ??  ?œâ??€ enable_cfg.sv              # enable_cfg_c : Enable Configuration Class shared among components
-    ??  ?œâ??€ packet_base_trans.sv       # base transaction for all transactions
-    ??  ?”â??€ rxeng_vip_pkg.sv           # All import and .sv/.svh include files for this project
-    ?œâ??€ tb_env/
-    ??  ?œâ??€ apb_coverage.sv            # apb_coverage_c : APB Agent Coverage collector
-    ??  ?œâ??€ apbrx_env.sv               # apbrx_env_c : wires agents, scoreboard and coverages
-    ??  ?œâ??€ apb_scoreboard.sv          # apb_scoreboard_c : Check correctness of Register Read/Write result
-    ??  ?œâ??€ rx_coverage.sv             # rx_coverage_c : RX Engine Coverage collector
-    ??  ?œâ??€ rx_env.sv                  # rx_env_c : HW1 RX Engine env
-    ??  ?œâ??€ rx_ref_model.sv            # rx_ref_model_c : Reference model to perform RX function
-    ??  ?œâ??€ rx_scoreboard.sv           # rx_scoreboard_c : Check correctness of RX Engine
-    ??  ?”â??€ uvmtb_apbrx.sv             # Top level testbench
-    ?”â??€ tests/
-        ?œâ??€ apbrx_test.sv              # launch sequence, report coverage and pass/fail
-        ?”â??€ rxseq_launcher.sv          # launch HW1 rx_sequence, re-used by HW2 apbrx_test
+HW2/
+â”œâ”€â”€ filelist_apben_rx.f              # Compile order management file
+â”œâ”€â”€ Makefile
+â”œâ”€â”€ README                           # This file
+â”œâ”€â”€ rtl/
+â”‚   â”œâ”€â”€ rx_eng.vp                    # Encrypted RX Engine RTL Code
+â”‚   â”œâ”€â”€ reg_apb.vp                   # Encrypted Register RTL Code
+â”‚   â””â”€â”€ apben_rx.vp                  # APB enabled RX Engine DUT Top
+â””â”€â”€ testbench/
+    â”œâ”€â”€ agent_apb/
+    â”‚   â”œâ”€â”€ apb_agent.sv             # apb_agent_c: instantiate APB sequencer, driver and monitor
+    â”‚   â”œâ”€â”€ apb_driver.sv            # apb_driver_c: drive APB transactions onto APB Bus interface
+    â”‚   â”œâ”€â”€ apb_monitor.sv           # apb_monitor_c: sample APB bus signals, publish to scoreboard
+    â”‚   â”œâ”€â”€ sequences/
+    â”‚   â”‚   â””â”€â”€ apb_sequence.sv      # apb_sequence_c: generate and manage APB Read/Write sequences
+    â”‚   â””â”€â”€ transactions/
+    â”‚       â””â”€â”€ apb_bus_trans.sv     # apb_bus_trans_c: transactions used by APB bus
+    â”‚
+    â”œâ”€â”€ agent_rx/
+    â”‚   â”œâ”€â”€ rx_agent.sv              # rx_agent_c: instantiate RX sequencer, driver, input monitor and output monitor
+    â”‚   â”œâ”€â”€ rx_driver.sv             # rx_driver_c: drive RX transactions onto input interface
+    â”‚   â”œâ”€â”€ rx_in_monitor.sv         # rx_in_monitor_c: sample RX inputs, publish request to scoreboard
+    â”‚   â”œâ”€â”€ rx_out_monitor.sv        # rx_out_monitor_c: sample RX outputs, publish response to scoreboard
+    â”‚   â”œâ”€â”€ sequences/
+    â”‚   â”‚   â”œâ”€â”€ rx_no_enable_seq.sv  # rx_no_enable_seq_c: override rx_sequence_c send_enable_cmd() task
+    â”‚   â”‚   â””â”€â”€ rx_sequence.sv       # rx_sequence_c: generate and manage RX transaction sequences
+    â”‚   â””â”€â”€ transactions/
+    â”‚       â”œâ”€â”€ rx_payload_body.sv   # rx_payload_body_c: RX data payload
+    â”‚       â”œâ”€â”€ rx_req_trans.sv      # rx_req_trans_c: RX request transactions
+    â”‚       â””â”€â”€ rx_rsp_trans.sv      # rx_rsp_trans_c: RX response transactions
+    â”‚
+    â”œâ”€â”€ interfaces/
+    â”‚   â”œâ”€â”€ apb_intf.sv              # APB interface
+    â”‚   â””â”€â”€ rx_intf.sv               # RX Engine interface
+    â”‚
+    â”œâ”€â”€ packages/
+    â”‚   â”œâ”€â”€ enable_cfg.sv            # enable_cfg_c: enable configuration class shared among components
+    â”‚   â”œâ”€â”€ packet_base_trans.sv     # Base transaction for all transactions
+    â”‚   â””â”€â”€ rxeng_vip_pkg.sv         # Package including all imports and .sv/.svh files for this project
+    â”‚
+    â”œâ”€â”€ tb_env/
+    â”‚   â”œâ”€â”€ apb_coverage.sv          # apb_coverage_c: APB Agent coverage collector
+    â”‚   â”œâ”€â”€ apbrx_env.sv             # apbrx_env_c: wire agents, scoreboard and coverages
+    â”‚   â”œâ”€â”€ apb_scoreboard.sv        # apb_scoreboard_c: check correctness of Register Read/Write results
+    â”‚   â”œâ”€â”€ rx_coverage.sv           # rx_coverage_c: RX Engine coverage collector
+    â”‚   â”œâ”€â”€ rx_env.sv                # rx_env_c: RX Engine environment
+    â”‚   â”œâ”€â”€ rx_ref_model.sv          # rx_ref_model_c: reference model for RX function
+    â”‚   â”œâ”€â”€ rx_scoreboard.sv         # rx_scoreboard_c: check correctness of RX Engine
+    â”‚   â””â”€â”€ uvmtb_apbrx.sv           # Top-level testbench
+    â”‚
+    â””â”€â”€ tests/
+        â”œâ”€â”€ apbrx_test.sv            # Launch sequence, report coverage and pass/fail
+        â””â”€â”€ rxseq_launcher.sv        # Launch rx_sequence, reused by apbrx_test
